@@ -1,0 +1,14 @@
+name = "calendme-api"
+main = "worker/index.mjs"
+compatibility_date = "2025-10-01"
+workers_dev = true
+[vars]
+APP_ORIGIN = "https://msasportas.github.io"
+APP_URL = "https://msasportas.github.io/Calendme/"
+GOOGLE_CALENDAR_ID = "primary"
+[[d1_databases]]
+binding = "DB"
+database_name = "calendme-db"
+database_id = "f3b8cad0-39d6-46b4-8241-ec1863f4b720"
+[triggers]
+crons = ["0 8 * * 0"]
