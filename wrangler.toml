@@ -1,7 +1,8 @@
-name = "calendme-api"
+name = "calendme"
 main = "worker/index.mjs"
 compatibility_date = "2025-10-01"
 workers_dev = true
+preview_urls = false
 [vars]
 APP_ORIGIN = "https://msasportas.github.io"
 APP_URL = "https://msasportas.github.io/Calendme/"
@@ -11,4 +12,4 @@ binding = "DB"
 database_name = "calendme-db"
 database_id = "f3b8cad0-39d6-46b4-8241-ec1863f4b720"
 [triggers]
-crons = ["0 8 * * 0"]
+crons = ["0 8 * * SUN"]
